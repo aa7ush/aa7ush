@@ -3,7 +3,6 @@
 - 🎓 I’m currently studying E&TC Engineering in JSPM's Rajarshi Shahu College Of Engineering
 - 📫 How to reach me:
   E-Mail: aayushnarkhede7@gmail.com
-  Instagram: aa7ush
   LinkedIn: Aayush Narkhede
 
 <!---
